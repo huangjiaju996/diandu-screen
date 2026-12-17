@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">点读屏</string>
+    <string name="service_label">点读屏</string>
+    <string name="service_desc">读取屏幕上显示的文字并用语音朗读出来，只为朗读服务，不采集、不上传任何数据。</string>
+    <string name="service_summary">双击悬浮球，点哪里读哪里</string>
+</resources>
