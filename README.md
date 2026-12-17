@@ -4,14 +4,16 @@
 
 安卓上一个极小的应用：屏幕边上的小方球双击一下，界面浮现一层淡遮罩，然后用手指点任意一段文字，它就用系统语音把这句话念出来。不用长按选中、不用调出菜单、不用复制粘贴。
 
-- 安装包约 150 KB，无广告、无弹窗、无后台常驻通知
+- 安装包 199 KB，无广告、无弹窗、无后台常驻通知
 - 全程离线：不申请网络权限、不含任何统计与第三方 SDK、不上传任何内容
 - 纯 Java + 原生控件，无 AndroidX、无 Kotlin、无 Gradle，命令行可直接构建
 - 要求 Android 8.0（API 26）及以上，已适配到 Android 14（API 34）
 
 ## 下载
 
-到本仓库的 **Releases** 页面下载最新 `点读屏-1.0.apk`，传到手机安装即可。
+[**点这里下载 点读屏 1.0（199 KB）**](https://github.com/huangjiaju996/diandu-screen/releases/download/v1.0/diandu-screen-1.0.apk)
+
+也可以在 **[Releases](https://github.com/huangjiaju996/diandu-screen/releases/latest)** 页面下载 `diandu-screen-1.0.apk`，传到手机安装即可。
 
 ## 安装
 
@@ -49,7 +51,7 @@ export ANDROID_HOME=/path/to/android-sdk
 bash build.sh
 ```
 
-构建流程：aapt2 compile → aapt2 link → javac → d8 → zipalign → apksigner，产物为 `点读屏-1.0.apk`。
+构建流程：aapt2 compile → aapt2 link → javac → d8 → zipalign → apksigner，产物为 `点读屏-1.0.apk`。上传到 Releases 时改名为 `diandu-screen-1.0.apk`——GitHub 会丢弃附件名里的中文，只留英文和数字。
 
 签名需要自备 keystore：`build.sh` 会自动生成 `build/ks.jks`，正式发布请换成你自己的。
 
